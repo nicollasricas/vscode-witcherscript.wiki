@@ -12,4 +12,4 @@ Steps
 
 ![Import mod 1 image](https://raw.githubusercontent.com/nicollasricas/vscode-witcherscript/master/wiki/images/importmod1.png)
 
-** The mod.name should be the same name used to create the mod directory.
+**The mod.name should be the same name used to create the mod directory.**
