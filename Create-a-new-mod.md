@@ -7,3 +7,5 @@ With VS Code opened, press _(Ctrl + Shift + P) - "Show All Commands"_ and use th
 ![Create mod 2 image](https://raw.githubusercontent.com/nicollasricas/vscode-witcherscript/master/wiki/images/createmod2.png)
 
 Select the folder which you want to save the mod, click OK and wait until VS Code opens the mod and done.
+
+![Create mod 3 image](https://raw.githubusercontent.com/nicollasricas/vscode-witcherscript/master/wiki/images/createmod3.png)
