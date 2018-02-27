@@ -14,7 +14,7 @@ After you install the extension there are a few things to do before start creati
 * "witcherscript.modMergerPath": The path containing mod merger files. 
    * optional, If you don't know this tool you don't need to set this property.
 
-Save the file and proceed with the wiki tutorials.
+Save the file and proceed with the wiki tutorials on creating mods, etc.
 
 ## Useful links:
 * [https://forums.cdprojektred.com/forum/en/the-witcher-series/the-witcher-3-wild-hunt/mod-discussions/64557-modding-the-witcher-3-a-collection-of-tools-you-need](https://forums.cdprojektred.com/forum/en/the-witcher-series/the-witcher-3-wild-hunt/mod-discussions/64557-modding-the-witcher-3-a-collection-of-tools-you-need)
