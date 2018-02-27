@@ -12,7 +12,7 @@ After you install the extension there are a few things to do before start creati
 * "witcherscript.gamePath": The path containing the game files.
 * "witcherscript.modKitPath": The path containing the mod kit files.
 * "witcherscript.modMergerPath": The path containing mod merger files. 
-   * optional, 
+   * optional, If you don't know this tool you don't need to set this property.
 
 Save the file and proceed with the wiki tutorials.
 
