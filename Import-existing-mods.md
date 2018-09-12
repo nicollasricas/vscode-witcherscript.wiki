@@ -11,6 +11,6 @@ Steps
    * "scripts directory/game/player/r4Player.ws"
 6. Open the folder created in step 1 with VS Code and edit the "witcher.package.json" like the image above:
 
-![Import mod 1 image](https://raw.githubusercontent.com/nicollasricas/vscode-witcherscript/master/wiki/images/importmod1.png)
+![Import mod 1 image](https://raw.githubusercontent.com/nicollasricas/vscode-witcherscript/master/docs/wiki/images/importmod1.png)
 
 **The mod.name should be the same name used to create the mod directory.**
