@@ -4,4 +4,4 @@ With VS Code opened, press _(Ctrl + Shift + P) - "Show All Commands"_ and use th
 
 When the cooking is done a directory with the cooked mod will be opened.
 
-![Create mod 1 image](https://raw.githubusercontent.com/nicollasricas/vscode-witcherscript/master/wiki/images/createmod1.png)
+![Create mod 1 image](https://raw.githubusercontent.com/nicollasricas/vscode-witcherscript/master/docs/wiki/images/createmod1.png)
