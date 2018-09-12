@@ -7,7 +7,7 @@ After you install the extension there are a few things to do before start creati
 
 3. Configure the extension properties in VS Code (File > Preferences > Settings).
 
-![Configure the extension 1 image](https://raw.githubusercontent.com/nicollasricas/vscode-witcherscript/master/wiki/images/configure1.png)
+![Configure the extension 1 image](https://raw.githubusercontent.com/nicollasricas/vscode-witcherscript/master/docs/wiki/images/configure1.png)
 
 * "witcherscript.gamePath": The path containing the game files.
 * "witcherscript.modKitPath": The path containing the mod kit files.
